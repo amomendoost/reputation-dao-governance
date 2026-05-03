@@ -1,0 +1,11 @@
+# Core scientific stack
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+
+# Agent-based simulation framework (Zargham et al., 2018)
+cadCAD>=0.4.28
+
+# Ethereum data extraction (only needed if re-running fetch_*.py)
+web3>=6.11
